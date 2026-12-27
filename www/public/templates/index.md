@@ -1,6 +1,6 @@
 # Servera templates
 
-93 apps, each with the databases it needs. Start one with `servera add -t <key>`, or press + on a Servera
+94 apps, each with the databases it needs. Start one with `servera add -t <key>`, or press + on a Servera
 dashboard and type its name. Each has a page of its own in Markdown, `/templates/<key>/index.md`.
 
 - [Activepieces](https://servera.build/templates/activepieces/) (`activepieces`, Automation): No-code automation with hundreds of integrations, AI agents and MCP, on Postgres and Redis.
@@ -12,6 +12,7 @@ dashboard and type its name. Each has a page of its own in Markdown, `/templates
 - [Audiobookshelf](https://servera.build/templates/audiobookshelf/) (`audiobookshelf`, Media): A server for audiobooks and podcasts, with apps that keep your progress in sync.
 - [Baserow](https://servera.build/templates/baserow/) (`baserow`, Productivity): A no-code database and Airtable alternative, with an app builder and automations, on Postgres and Redis.
 - [BookStack](https://servera.build/templates/bookstack/) (`bookstack`, Content): Documentation organized as shelves, books and pages, on MariaDB.
+- [Budibase](https://servera.build/templates/budibase/) (`budibase`, Productivity): A low-code builder for internal tools, forms and workflows on your own data. Needs about 4 GB of memory.
 - [Cap](https://servera.build/templates/cap/) (`cap`, Security): A privacy-friendly CAPTCHA for your sites that checks visitors with a proof of work instead of pictures, with a dashboard for site keys, traffic and rules.
 - [changedetection.io](https://servera.build/templates/changedetection/) (`changedetection`, Monitoring): Watch web pages for changes and get notified by email, ntfy or a webhook, with a headless browser for pages that need JavaScript.
 - [Chatwoot](https://servera.build/templates/chatwoot/) (`chatwoot`, Communication): A shared inbox for website live chat, email and social messages, with a help center, on Postgres with pgvector and Redis; needs about 2 GB of memory, and files live in a bucket on the control plane's disk.

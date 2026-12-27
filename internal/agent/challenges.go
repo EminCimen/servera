@@ -15,8 +15,8 @@ import (
 )
 
 // A name may lead to several servers, and each one's edge orders a certificate of its own. The CA looks at
-// any of them, so the check of one server's order arrives at another. (ADR 0137) Caddy answers those of its own orders
-// before any route; the edge sends the others here, and the agent asks the other servers.
+// any of them, so the check of one server's order arrives at another (ADR 0137). Caddy answers those of its
+// own orders before any route; the edge sends the others here, and the agent asks the other servers.
 
 // challengePath is where a CA looks for the answer of an order (RFC 8555, section 8.3).
 const challengePath = "/.well-known/acme-challenge/"

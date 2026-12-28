@@ -13,6 +13,13 @@ How to write an entry:
   upgrading (a changed default, a manual step, a deprecation). Say "Nothing to do" otherwise.
 - At release time, rename **Unreleased** to the version and date: `## v0.2.0 (2027-01-15)`.
 
+## Unreleased
+
+### Security
+
+- **BuildKit 0.35.2.** It fixes nine published vulnerabilities, among them ones that let a build step stop the builder
+  (CVE-2026-147364) and a crafted request write files outside its directory (CVE-2026-147367, CVE-2026-147368).
+
 ## v0.1.0-rc.58 (2026-12-27)
 
 ### Security
